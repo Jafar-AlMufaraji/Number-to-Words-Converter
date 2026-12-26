@@ -2,6 +2,8 @@
 
 A C# Windows Forms app that spells out whole numbers in English as you type.
 
+![Number to Words Converter showing 2026 as Two Thousand Twenty Six](docs/converter.png)
+
 | Input | Output |
 | --- | --- |
 | 0 | Zero |
